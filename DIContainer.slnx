@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DIContainer/DIContainer.csproj" />
+  <Project Path="DIContainerTests/DIContainerTests/DIContainerTests.csproj" />
+</Solution>
